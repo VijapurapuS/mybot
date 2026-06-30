@@ -2,6 +2,6 @@
 # Usage: pip install -r requirements.txt
 
 Flask>=0.11
-chatterbot==0.7.4
+chatterbot==1.2.14
 chatterbot-corpus>=1.0
 SQLAlchemy>=1.1
